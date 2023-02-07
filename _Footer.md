@@ -1,0 +1,1 @@
+[ScalarKit](https://github.com/Juke-Duke/ScalarKit) Wiki - _Licensed under [MIT](https://github.com/Juke-Duke/ScalarKit/blob/dev/LICENSE)_
