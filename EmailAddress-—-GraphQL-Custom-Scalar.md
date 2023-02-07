@@ -83,5 +83,7 @@ Every input following the valid String formats as described above must be accept
 # References
 
 [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322)
+
 [RFC 6531](https://www.rfc-editor.org/rfc/rfc6531)
+
 [Wikipedia](https://en.wikipedia.org/wiki/Email_address)
